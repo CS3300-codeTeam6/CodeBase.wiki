@@ -1,1 +1,1 @@
-Welcome to the CodeBase wiki!
+### Hey! Our wiki is now located [here](https://github.com/CS3300-codeTeam6/Wiki/wiki)!
